@@ -1,0 +1,14 @@
+/build*/
+/models/
+/checkpoints/
+/.env*
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pem
+*.key
+*.o
+*.a
+.DS_Store
+__pycache__/

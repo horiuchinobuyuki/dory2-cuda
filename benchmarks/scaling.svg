@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="880" height="340" role="img" aria-label="Aggregate decode throughput and TTFT P95 against concurrency at K=2">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; font-size: 11px; }
+    .title { font-size: 13.5px; font-weight: 600; }
+    .tick { font-size: 10px; fill: #57606a; }
+    .axis { font-size: 11px; font-weight: 500; fill: #24292f; }
+  </style>
+  <rect x="1" y="1" width="878" height="338" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+  <line x1="440" y1="48" x2="440" y2="322" stroke="#eaeef2" stroke-width="1.2"/>
+  <path d="M26 26 h24" stroke="#059669" stroke-width="2.2" stroke-dasharray="5 3"/><circle cx="38" cy="26" r="3.4" stroke="#059669" stroke-width="1.6" fill="#ffffff"/><text x="56" y="30" style="font-weight:500;fill:#059669">d2c BF16</text>
+  <path d="M168 26 h24" stroke="#059669" stroke-width="2.2" /><circle cx="180" cy="26" r="3.4" stroke="#059669" stroke-width="1.6" fill="#059669"/><text x="198" y="30" style="font-weight:600;fill:#059669">d2c Q5H</text>
+  <path d="M310 26 h24" stroke="#d97706" stroke-width="2.2" stroke-dasharray="5 3"/><circle cx="322" cy="26" r="3.4" stroke="#d97706" stroke-width="1.6" fill="#ffffff"/><text x="340" y="30" style="font-weight:500;fill:#d97706">vLLM BF16</text>
+  <path d="M452 26 h24" stroke="#d97706" stroke-width="2.2" /><circle cx="464" cy="26" r="3.4" stroke="#d97706" stroke-width="1.6" fill="#d97706"/><text x="482" y="30" style="font-weight:600;fill:#d97706">vLLM NVFP4</text>
+  <path d="M594 26 h24" stroke="#7e22ce" stroke-width="2.2" stroke-dasharray="5 3"/><circle cx="606" cy="26" r="3.4" stroke="#7e22ce" stroke-width="1.6" fill="#ffffff"/><text x="624" y="30" style="font-weight:500;fill:#7e22ce">llama.cpp BF16</text>
+  <path d="M736 26 h24" stroke="#7e22ce" stroke-width="2.2" /><circle cx="748" cy="26" r="3.4" stroke="#7e22ce" stroke-width="1.6" fill="#7e22ce"/><text x="766" y="30" style="font-weight:600;fill:#7e22ce">llama.cpp Q5_K_M</text>
+  <text class="title" x="58" y="66">Aggregate decode throughput (tok/s)</text>
+  <path d="M58 274 h345" stroke="#eaeef2"/><text class="tick" x="49" y="277.5" text-anchor="end">0</text>
+  <path d="M58 228 h345" stroke="#eaeef2"/><text class="tick" x="49" y="231.5" text-anchor="end">300</text>
+  <path d="M58 182 h345" stroke="#eaeef2"/><text class="tick" x="49" y="185.5" text-anchor="end">600</text>
+  <path d="M58 136 h345" stroke="#eaeef2"/><text class="tick" x="49" y="139.5" text-anchor="end">900</text>
+  <path d="M58 90 h345" stroke="#eaeef2"/><text class="tick" x="49" y="93.5" text-anchor="end">1200</text>
+  <line x1="58" y1="90" x2="58" y2="274" stroke="#8c959f" stroke-width="1.1"/>
+  <line x1="58" y1="274" x2="403" y2="274" stroke="#8c959f" stroke-width="1.1"/>
+  <line x1="58" y1="274" x2="58" y2="278" stroke="#8c959f"/><text class="tick" x="58" y="292" text-anchor="middle">1</text>
+  <line x1="127" y1="274" x2="127" y2="278" stroke="#8c959f"/><text class="tick" x="127" y="292" text-anchor="middle">2</text>
+  <line x1="196" y1="274" x2="196" y2="278" stroke="#8c959f"/><text class="tick" x="196" y="292" text-anchor="middle">4</text>
+  <line x1="265" y1="274" x2="265" y2="278" stroke="#8c959f"/><text class="tick" x="265" y="292" text-anchor="middle">8</text>
+  <line x1="334" y1="274" x2="334" y2="278" stroke="#8c959f"/><text class="tick" x="334" y="292" text-anchor="middle">16</text>
+  <line x1="403" y1="274" x2="403" y2="278" stroke="#8c959f"/><text class="tick" x="403" y="292" text-anchor="middle">32</text>
+  <polyline fill="none" stroke="#059669" stroke-width="1.9" opacity="0.78" points="58,251.35 127,240.08 196,217.84 265,195.27 334,176.39 403,165.31" stroke-dasharray="5 3"/>
+  <circle cx="58" cy="251.35" r="3.7" stroke-width="1.7" stroke="#059669" fill="#ffffff"><title>d2c BF16: 147.72</title></circle>
+  <circle cx="127" cy="240.08" r="3.7" stroke-width="1.7" stroke="#059669" fill="#ffffff"><title>d2c BF16: 221.19</title></circle>
+  <circle cx="196" cy="217.84" r="3.7" stroke-width="1.7" stroke="#059669" fill="#ffffff"><title>d2c BF16: 366.28</title></circle>
+  <circle cx="265" cy="195.27" r="3.7" stroke-width="1.7" stroke="#059669" fill="#ffffff"><title>d2c BF16: 513.47</title></circle>
+  <circle cx="334" cy="176.39" r="3.7" stroke-width="1.7" stroke="#059669" fill="#ffffff"><title>d2c BF16: 636.60</title></circle>
+  <circle cx="403" cy="165.31" r="3.7" stroke-width="1.7" stroke="#059669" fill="#ffffff"><title>d2c BF16: 708.84</title></circle>
+  <polyline fill="none" stroke="#059669" stroke-width="2.5" opacity="1.0" points="58,234.69 127,224.51 196,192.87 265,170.17 334,154.56 403,143.22" />
+  <circle cx="58" cy="234.69" r="3.8" stroke-width="1.7" stroke="#059669" fill="#059669"><title>d2c Q5H: 256.36</title></circle>
+  <circle cx="127" cy="224.51" r="3.8" stroke-width="1.7" stroke="#059669" fill="#059669"><title>d2c Q5H: 322.74</title></circle>
+  <circle cx="196" cy="192.87" r="3.8" stroke-width="1.7" stroke="#059669" fill="#059669"><title>d2c Q5H: 529.13</title></circle>
+  <circle cx="265" cy="170.17" r="3.8" stroke-width="1.7" stroke="#059669" fill="#059669"><title>d2c Q5H: 677.18</title></circle>
+  <circle cx="334" cy="154.56" r="3.8" stroke-width="1.7" stroke="#059669" fill="#059669"><title>d2c Q5H: 778.93</title></circle>
+  <circle cx="403" cy="143.22" r="3.8" stroke-width="1.7" stroke="#059669" fill="#059669"><title>d2c Q5H: 852.89</title></circle>
+  <polyline fill="none" stroke="#d97706" stroke-width="1.9" opacity="0.78" points="58,256.39 127,245.72 196,223.97 265,201.83 334,179.19 403,162.30" stroke-dasharray="5 3"/>
+  <circle cx="58" cy="256.39" r="3.7" stroke-width="1.7" stroke="#d97706" fill="#ffffff"><title>vLLM BF16: 114.84</title></circle>
+  <circle cx="127" cy="245.72" r="3.7" stroke-width="1.7" stroke="#d97706" fill="#ffffff"><title>vLLM BF16: 184.46</title></circle>
+  <circle cx="196" cy="223.97" r="3.7" stroke-width="1.7" stroke="#d97706" fill="#ffffff"><title>vLLM BF16: 326.28</title></circle>
+  <circle cx="265" cy="201.83" r="3.7" stroke-width="1.7" stroke="#d97706" fill="#ffffff"><title>vLLM BF16: 470.64</title></circle>
+  <circle cx="334" cy="179.19" r="3.7" stroke-width="1.7" stroke="#d97706" fill="#ffffff"><title>vLLM BF16: 618.32</title></circle>
+  <circle cx="403" cy="162.30" r="3.7" stroke-width="1.7" stroke="#d97706" fill="#ffffff"><title>vLLM BF16: 728.49</title></circle>
+  <polyline fill="none" stroke="#d97706" stroke-width="2.5" opacity="1.0" points="58,254.06 127,239.17 196,212.11 265,194.91 334,174.73 403,161.13" />
+  <circle cx="58" cy="254.06" r="3.8" stroke-width="1.7" stroke="#d97706" fill="#d97706"><title>vLLM NVFP4: 130.04</title></circle>
+  <circle cx="127" cy="239.17" r="3.8" stroke-width="1.7" stroke="#d97706" fill="#d97706"><title>vLLM NVFP4: 227.14</title></circle>
+  <circle cx="196" cy="212.11" r="3.8" stroke-width="1.7" stroke="#d97706" fill="#d97706"><title>vLLM NVFP4: 403.64</title></circle>
+  <circle cx="265" cy="194.91" r="3.8" stroke-width="1.7" stroke="#d97706" fill="#d97706"><title>vLLM NVFP4: 515.82</title></circle>
+  <circle cx="334" cy="174.73" r="3.8" stroke-width="1.7" stroke="#d97706" fill="#d97706"><title>vLLM NVFP4: 647.43</title></circle>
+  <circle cx="403" cy="161.13" r="3.8" stroke-width="1.7" stroke="#d97706" fill="#d97706"><title>vLLM NVFP4: 736.09</title></circle>
+  <polyline fill="none" stroke="#7e22ce" stroke-width="1.9" opacity="0.78" points="58,258.30 127,251.03 196,246.06 265,244.42 334,240.62 403,233.08" stroke-dasharray="5 3"/>
+  <circle cx="58" cy="258.30" r="3.7" stroke-width="1.7" stroke="#7e22ce" fill="#ffffff"><title>llama.cpp BF16: 102.41</title></circle>
+  <circle cx="127" cy="251.03" r="3.7" stroke-width="1.7" stroke="#7e22ce" fill="#ffffff"><title>llama.cpp BF16: 149.82</title></circle>
+  <circle cx="196" cy="246.06" r="3.7" stroke-width="1.7" stroke="#7e22ce" fill="#ffffff"><title>llama.cpp BF16: 182.19</title></circle>
+  <circle cx="265" cy="244.42" r="3.7" stroke-width="1.7" stroke="#7e22ce" fill="#ffffff"><title>llama.cpp BF16: 192.92</title></circle>
+  <circle cx="334" cy="240.62" r="3.7" stroke-width="1.7" stroke="#7e22ce" fill="#ffffff"><title>llama.cpp BF16: 217.71</title></circle>
+  <circle cx="403" cy="233.08" r="3.7" stroke-width="1.7" stroke="#7e22ce" fill="#ffffff"><title>llama.cpp BF16: 266.87</title></circle>
+  <polyline fill="none" stroke="#7e22ce" stroke-width="2.5" opacity="1.0" points="58,251.55 127,238.64 196,236.14 265,236.04 334,232.02 403,227.40" />
+  <circle cx="58" cy="251.55" r="3.8" stroke-width="1.7" stroke="#7e22ce" fill="#7e22ce"><title>llama.cpp Q5_K_M: 146.38</title></circle>
+  <circle cx="127" cy="238.64" r="3.8" stroke-width="1.7" stroke="#7e22ce" fill="#7e22ce"><title>llama.cpp Q5_K_M: 230.64</title></circle>
+  <circle cx="196" cy="236.14" r="3.8" stroke-width="1.7" stroke="#7e22ce" fill="#7e22ce"><title>llama.cpp Q5_K_M: 246.92</title></circle>
+  <circle cx="265" cy="236.04" r="3.8" stroke-width="1.7" stroke="#7e22ce" fill="#7e22ce"><title>llama.cpp Q5_K_M: 247.57</title></circle>
+  <circle cx="334" cy="232.02" r="3.8" stroke-width="1.7" stroke="#7e22ce" fill="#7e22ce"><title>llama.cpp Q5_K_M: 273.80</title></circle>
+  <circle cx="403" cy="227.40" r="3.8" stroke-width="1.7" stroke="#7e22ce" fill="#7e22ce"><title>llama.cpp Q5_K_M: 303.92</title></circle>
+  <text class="axis" x="230" y="318" text-anchor="middle">Concurrent requests (C)</text>
+  <text class="title" x="498" y="66">TTFT P95 (seconds, lower is faster)</text>
+  <path d="M498 274 h345" stroke="#eaeef2"/><text class="tick" x="489" y="277.5" text-anchor="end">0</text>
+  <path d="M498 228 h345" stroke="#eaeef2"/><text class="tick" x="489" y="231.5" text-anchor="end">6</text>
+  <path d="M498 182 h345" stroke="#eaeef2"/><text class="tick" x="489" y="185.5" text-anchor="end">12</text>
+  <path d="M498 136 h345" stroke="#eaeef2"/><text class="tick" x="489" y="139.5" text-anchor="end">18</text>
+  <path d="M498 90 h345" stroke="#eaeef2"/><text class="tick" x="489" y="93.5" text-anchor="end">24</text>
+  <line x1="498" y1="90" x2="498" y2="274" stroke="#8c959f" stroke-width="1.1"/>
+  <line x1="498" y1="274" x2="843" y2="274" stroke="#8c959f" stroke-width="1.1"/>
+  <line x1="498" y1="274" x2="498" y2="278" stroke="#8c959f"/><text class="tick" x="498" y="292" text-anchor="middle">1</text>
+  <line x1="567" y1="274" x2="567" y2="278" stroke="#8c959f"/><text class="tick" x="567" y="292" text-anchor="middle">2</text>
+  <line x1="636" y1="274" x2="636" y2="278" stroke="#8c959f"/><text class="tick" x="636" y="292" text-anchor="middle">4</text>
+  <line x1="705" y1="274" x2="705" y2="278" stroke="#8c959f"/><text class="tick" x="705" y="292" text-anchor="middle">8</text>
+  <line x1="774" y1="274" x2="774" y2="278" stroke="#8c959f"/><text class="tick" x="774" y="292" text-anchor="middle">16</text>
+  <line x1="843" y1="274" x2="843" y2="278" stroke="#8c959f"/><text class="tick" x="843" y="292" text-anchor="middle">32</text>
+  <polyline fill="none" stroke="#059669" stroke-width="1.9" opacity="0.78" points="498,272.50 567,269.77 636,267.23 705,259.60 774,244.17 843,216.56" stroke-dasharray="5 3"/>
+  <circle cx="498" cy="272.50" r="3.7" stroke-width="1.7" stroke="#059669" fill="#ffffff"><title>d2c BF16: 0.20</title></circle>
+  <circle cx="567" cy="269.77" r="3.7" stroke-width="1.7" stroke="#059669" fill="#ffffff"><title>d2c BF16: 0.55</title></circle>
+  <circle cx="636" cy="267.23" r="3.7" stroke-width="1.7" stroke="#059669" fill="#ffffff"><title>d2c BF16: 0.88</title></circle>
+  <circle cx="705" cy="259.60" r="3.7" stroke-width="1.7" stroke="#059669" fill="#ffffff"><title>d2c BF16: 1.88</title></circle>
+  <circle cx="774" cy="244.17" r="3.7" stroke-width="1.7" stroke="#059669" fill="#ffffff"><title>d2c BF16: 3.89</title></circle>
+  <circle cx="843" cy="216.56" r="3.7" stroke-width="1.7" stroke="#059669" fill="#ffffff"><title>d2c BF16: 7.49</title></circle>
+  <polyline fill="none" stroke="#059669" stroke-width="2.5" opacity="1.0" points="498,272.82 567,270.39 636,268.79 705,262.75 774,250.39 843,228.49" />
+  <circle cx="498" cy="272.82" r="3.8" stroke-width="1.7" stroke="#059669" fill="#059669"><title>d2c Q5H: 0.15</title></circle>
+  <circle cx="567" cy="270.39" r="3.8" stroke-width="1.7" stroke="#059669" fill="#059669"><title>d2c Q5H: 0.47</title></circle>
+  <circle cx="636" cy="268.79" r="3.8" stroke-width="1.7" stroke="#059669" fill="#059669"><title>d2c Q5H: 0.68</title></circle>
+  <circle cx="705" cy="262.75" r="3.8" stroke-width="1.7" stroke="#059669" fill="#059669"><title>d2c Q5H: 1.47</title></circle>
+  <circle cx="774" cy="250.39" r="3.8" stroke-width="1.7" stroke="#059669" fill="#059669"><title>d2c Q5H: 3.08</title></circle>
+  <circle cx="843" cy="228.49" r="3.8" stroke-width="1.7" stroke="#059669" fill="#059669"><title>d2c Q5H: 5.94</title></circle>
+  <polyline fill="none" stroke="#d97706" stroke-width="1.9" opacity="0.78" points="498,272.15 567,270.37 636,266.74 705,259.46 774,244.72 843,216.74" stroke-dasharray="5 3"/>
+  <circle cx="498" cy="272.15" r="3.7" stroke-width="1.7" stroke="#d97706" fill="#ffffff"><title>vLLM BF16: 0.24</title></circle>
+  <circle cx="567" cy="270.37" r="3.7" stroke-width="1.7" stroke="#d97706" fill="#ffffff"><title>vLLM BF16: 0.47</title></circle>
+  <circle cx="636" cy="266.74" r="3.7" stroke-width="1.7" stroke="#d97706" fill="#ffffff"><title>vLLM BF16: 0.95</title></circle>
+  <circle cx="705" cy="259.46" r="3.7" stroke-width="1.7" stroke="#d97706" fill="#ffffff"><title>vLLM BF16: 1.90</title></circle>
+  <circle cx="774" cy="244.72" r="3.7" stroke-width="1.7" stroke="#d97706" fill="#ffffff"><title>vLLM BF16: 3.82</title></circle>
+  <circle cx="843" cy="216.74" r="3.7" stroke-width="1.7" stroke="#d97706" fill="#ffffff"><title>vLLM BF16: 7.47</title></circle>
+  <polyline fill="none" stroke="#d97706" stroke-width="2.5" opacity="1.0" points="498,272.02 567,270.06 636,266.06 705,258.00 774,241.80 843,210.34" />
+  <circle cx="498" cy="272.02" r="3.8" stroke-width="1.7" stroke="#d97706" fill="#d97706"><title>vLLM NVFP4: 0.26</title></circle>
+  <circle cx="567" cy="270.06" r="3.8" stroke-width="1.7" stroke="#d97706" fill="#d97706"><title>vLLM NVFP4: 0.51</title></circle>
+  <circle cx="636" cy="266.06" r="3.8" stroke-width="1.7" stroke="#d97706" fill="#d97706"><title>vLLM NVFP4: 1.04</title></circle>
+  <circle cx="705" cy="258.00" r="3.8" stroke-width="1.7" stroke="#d97706" fill="#d97706"><title>vLLM NVFP4: 2.09</title></circle>
+  <circle cx="774" cy="241.80" r="3.8" stroke-width="1.7" stroke="#d97706" fill="#d97706"><title>vLLM NVFP4: 4.20</title></circle>
+  <circle cx="843" cy="210.34" r="3.8" stroke-width="1.7" stroke="#d97706" fill="#d97706"><title>vLLM NVFP4: 8.30</title></circle>
+  <polyline fill="none" stroke="#7e22ce" stroke-width="1.9" opacity="0.78" points="498,268.18 567,263.29 636,252.87 705,229.69 774,187.75 843,109.19" stroke-dasharray="5 3"/>
+  <circle cx="498" cy="268.18" r="3.7" stroke-width="1.7" stroke="#7e22ce" fill="#ffffff"><title>llama.cpp BF16: 0.76</title></circle>
+  <circle cx="567" cy="263.29" r="3.7" stroke-width="1.7" stroke="#7e22ce" fill="#ffffff"><title>llama.cpp BF16: 1.40</title></circle>
+  <circle cx="636" cy="252.87" r="3.7" stroke-width="1.7" stroke="#7e22ce" fill="#ffffff"><title>llama.cpp BF16: 2.76</title></circle>
+  <circle cx="705" cy="229.69" r="3.7" stroke-width="1.7" stroke="#7e22ce" fill="#ffffff"><title>llama.cpp BF16: 5.78</title></circle>
+  <circle cx="774" cy="187.75" r="3.7" stroke-width="1.7" stroke="#7e22ce" fill="#ffffff"><title>llama.cpp BF16: 11.25</title></circle>
+  <circle cx="843" cy="109.19" r="3.7" stroke-width="1.7" stroke="#7e22ce" fill="#ffffff"><title>llama.cpp BF16: 21.50</title></circle>
+  <polyline fill="none" stroke="#7e22ce" stroke-width="2.5" opacity="1.0" points="498,268.79 567,263.69 636,253.23 705,231.26 774,190.66 843,114.23" />
+  <circle cx="498" cy="268.79" r="3.8" stroke-width="1.7" stroke="#7e22ce" fill="#7e22ce"><title>llama.cpp Q5_K_M: 0.68</title></circle>
+  <circle cx="567" cy="263.69" r="3.8" stroke-width="1.7" stroke="#7e22ce" fill="#7e22ce"><title>llama.cpp Q5_K_M: 1.34</title></circle>
+  <circle cx="636" cy="253.23" r="3.8" stroke-width="1.7" stroke="#7e22ce" fill="#7e22ce"><title>llama.cpp Q5_K_M: 2.71</title></circle>
+  <circle cx="705" cy="231.26" r="3.8" stroke-width="1.7" stroke="#7e22ce" fill="#7e22ce"><title>llama.cpp Q5_K_M: 5.58</title></circle>
+  <circle cx="774" cy="190.66" r="3.8" stroke-width="1.7" stroke="#7e22ce" fill="#7e22ce"><title>llama.cpp Q5_K_M: 10.87</title></circle>
+  <circle cx="843" cy="114.23" r="3.8" stroke-width="1.7" stroke="#7e22ce" fill="#7e22ce"><title>llama.cpp Q5_K_M: 20.84</title></circle>
+  <text class="axis" x="670" y="318" text-anchor="middle">Concurrent requests (C)</text>
+</svg>

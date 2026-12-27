@@ -1,0 +1,54 @@
+{
+  "engine": "llama",
+  "loops": 2,
+  "rows": [
+    {
+      "index": 0,
+      "ttft": 0.6688442750601098,
+      "seconds": 2.4135961029678583,
+      "decode_window": 1.744535952922888,
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 256,
+        "prompt_tokens": 4096,
+        "total_tokens": 4352,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "index": 1,
+      "ttft": 0.6670525729423389,
+      "seconds": 2.413597292965278,
+      "decode_window": 1.7463243750389665,
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 256,
+        "prompt_tokens": 4096,
+        "total_tokens": 4352,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    },
+    {
+      "index": 2,
+      "ttft": 0.6662346520461142,
+      "seconds": 2.4101224000332877,
+      "decode_window": 1.7437265489716083,
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 256,
+        "prompt_tokens": 4096,
+        "total_tokens": 4352,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      }
+    }
+  ],
+  "first_text_ms": 667.0525729423389,
+  "tokens_per_second": 146.17067626078986,
+  "seconds": 2.4135961029678583
+}

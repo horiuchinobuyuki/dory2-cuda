@@ -1,0 +1,25 @@
+{
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "device_index": 1,
+  "driver": "595.112.07",
+  "single_request": {"warmup_output":16,"trials":3,"server_slots":8},
+  "concurrency": {"server_slots":32,"levels":[1,2,4,8,16,32],"requests":[8,8,8,16,32,64],"warmup_output":256,"scheduling":"closed loop"},
+  "context":8192,
+  "speed_input":4096,
+  "speed_output":256,
+  "loops":2,
+  "prefill_loops":2,
+  "prefix_reuse":false,
+  "thinking":false,
+  "speculation":false,
+  "lora":[],
+  "quality":{"server_slots":8,"input_min":53,"input_max":372,"greedy":600,"sampling":1800,"temperature":1,"top_p":0.95,"top_k":0,"repetition_penalty":1},
+  "vb":{"engine":"vLLM","weights":"BF16","kv":"BF16","mode":"per_loop"},
+  "nv":{"engine":"vLLM","weights":"searched-3p5gb","kv":"FP8","mode":"last_loop","model":"nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4","revision":"f022d0a377748caa0442ee6b008d2b7f1113a7d2","kernel":"Marlin weight-only NVFP4 and MXFP8","gpu_memory_utilization":0.65},
+  "lb":{"engine":"llama.cpp","weights":"BF16 GGUF","kv":"BF16","mode":"per_loop"},
+  "lq":{"engine":"llama.cpp","weights":"Q5_K_M","kv":"Q8_0","mode":"last_loop","weight_bpw":5.8761,"gguf_sha256":"ef4297260f1c9b29c2a9cc984024ac0a1fd9932a46f0558617d18a481a39d2f4","kv_layers":6},
+  "excluded":[
+    {"stage":"GGUF preparation","reason":"First invocation without GPU passthrough could not load libcuda.so.1. Repeated with GPU 1 visible."},
+    {"stage":"vLLM BF16 checkpoint with --quantization fp8 --kv-cache-dtype fp8 and last_loop","reason":"ValueError: Dory2.0 quantization uses per_tensor_quantization; do not pass --quantization"}
+  ]
+}

@@ -1,0 +1,7 @@
+tag,group,ttft_ms,min_cached,max_cached,matches,trials
+db,cold,645.09,0,0,3,3
+db,warm,56.21,16128,16128,3,3
+db,repeat,56.9,16128,16128,3,3
+dq,cold,467.42,0,0,3,3
+dq,warm,32.19,16128,16128,3,3
+dq,repeat,32.11,16128,16128,3,3

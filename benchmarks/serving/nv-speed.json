@@ -1,0 +1,45 @@
+{
+  "engine": "vllm",
+  "loops": 2,
+  "rows": [
+    {
+      "index": 0,
+      "ttft": 0.25368389301002026,
+      "seconds": 2.206292390008457,
+      "decode_window": 1.9525423080194741,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 4096,
+        "total_tokens": 4352,
+        "completion_tokens": 256
+      }
+    },
+    {
+      "index": 1,
+      "ttft": 0.25063274696003646,
+      "seconds": 2.2023875979939476,
+      "decode_window": 1.9516864150064066,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 4096,
+        "total_tokens": 4352,
+        "completion_tokens": 256
+      }
+    },
+    {
+      "index": 2,
+      "ttft": 0.24982969311531633,
+      "seconds": 2.202920489013195,
+      "decode_window": 1.9530358898919076,
+      "finish": "length",
+      "usage": {
+        "prompt_tokens": 4096,
+        "total_tokens": 4352,
+        "completion_tokens": 256
+      }
+    }
+  ],
+  "first_text_ms": 250.63274696003646,
+  "tokens_per_second": 130.59896267172547,
+  "seconds": 2.202920489013195
+}
